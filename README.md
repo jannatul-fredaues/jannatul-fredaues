@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Jannatul Ferdaues</h1>
 
-<p align="center">I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and actionable business decisions. I work with Python, data analysis, statistical techniques, and machine learning to explore datasets, identify patterns, uncover trends, and solve real-world problems.</p>
+<p align="center">I'm an aspiring Data Analyst who enjoys working with data, finding patterns, and turning information into meaningful insights using Python, SQL, and data visualization.</p>
 
 -------------------
 
