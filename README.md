@@ -1,18 +1,25 @@
 <h1 align="center">Hi, I'm Jannatul Ferdaues</h1>
 
-<p align="center">AI & Machine Learning enthusiast building intelligent systems using computer vision, NLP, deep learning, and LLM-powered applications.</p>
+<p align="center">I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and actionable business decisions. I work with Python, data analysis, statistical techniques, and machine learning to explore datasets, identify patterns, uncover trends, and solve real-world problems.</p>
 
 -------------------
 
 ### Interested in:
-- Computer Vision
-- Natural Language Processing
-- AI-powered Web Platforms
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Preprocessing
+- Statistical Analysis
+- Data Visualization & Storytelling
+- Predictive Analytics
 
 ### Currently working on:
 - Image dataset creation
 - Background removal pipelines
 - AI review scoring systems
+- Real-world data analysis projects
+- Data cleaning and feature engineering
+- Interactive dashboards and data visualization
+- Statistical analysis and predictive modeling
+- Kaggle datasets and data-driven projects
 
 -------------------
 
